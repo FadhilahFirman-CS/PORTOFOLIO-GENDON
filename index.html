@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
     <link
@@ -26,25 +26,15 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.css?v=5" />
   </head>
   <body>
-    <div class="fps-intro" id="fpsIntro" role="status" aria-label="Memuat portofolio">
-      <div class="fps-intro-grid"></div>
-      <div class="fps-intro-content">
-        <p class="fps-intro-kicker">FFS · DIGITAL PORTFOLIO</p>
-        <h1>Creating<span class="intro-spark">.</span></h1>
-        <div class="fps-loader"><span></span><i></i></div>
-        <div class="fps-intro-meta">
-          <span>Good things take a moment</span>
-          <span id="fpsProgress">00%</span>
-        </div>
-      </div>
+    <div class="bg-ambient" aria-hidden="true">
+      <div class="aurora-blob blob-1"></div>
+      <div class="aurora-blob blob-2"></div>
+      <div class="aurora-blob blob-3"></div>
+      <div class="bg-noise"></div>
     </div>
-    <div class="bg-grid"></div>
-    <div class="smoke smoke-1"></div>
-    <div class="smoke smoke-2"></div>
-    <div class="smoke smoke-3"></div>
 
     <header class="topbar">
       <div class="container d-flex justify-content-between align-items-center px-0">
@@ -70,12 +60,14 @@
     <main class="container">
       <section class="hero row align-items-center reveal" id="home">
         <div class="col-lg-7 hero-copy">
-          <p class="eyebrow">FRONT-END DEVELOPER - CREATIVE DIGITAL EXPERIENCE</p>
-          <h1 class="glitch" aria-label="Fadhilah Firman Saputro">
-            <span class="line typing-line">FADHILAH FIRMAN</span>
-            <span class="line typing-line">SAPUTRO</span>
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Front-End Developer · Yogyakarta</span>
+          </div>
+          <h1 class="hero-title" aria-label="Fadhilah Firman Saputro">
+            <span class="line">Fadhilah Firman</span>
+            <span class="line line-accent">Saputro</span>
           </h1>
-          <span class="typing-cursor" aria-hidden="true">_</span>
           <p class="subtitle">
             Saya adalah mahasiswa Informatika yang fokus pada pengembangan web, khususnya
             front-end. Saya tertarik pada pembuatan antarmuka yang tidak hanya menarik secara
@@ -216,6 +208,14 @@
 
         <div class="experience-grid">
           <article class="exp-card">
+            <span class="tag">DINAS PARIWISATA DIY (BPKI) · DES 2026 – MEI 2027</span>
+            <h3>Pembaharuan Web Jogja IP</h3>
+            <p>
+              Kontrak pengembangan dan pembaruan website Jogja IP di Dinas Pariwisata DIY (BPKI) untuk meningkatkan tampilan, struktur informasi, dan pengalaman pengguna.
+            </p>
+          </article>
+
+          <article class="exp-card">
             <span class="tag">RADIO JIZ FM</span>
             <h3>Pengisi Suara Siaran</h3>
             <p>
@@ -242,11 +242,29 @@
         <div class="project-grid">
           <article class="project-card">
             <div class="project-visual" aria-hidden="true">
-              <img src="assets/DIGITAL-MENU (2).png" alt="" />
+              <img src="assets/KALKULATOR-HPP-UMKM.png" alt="" />
             </div>
             <div class="project-header">
               <span>Website</span>
               <span class="status">Terbaru</span>
+            </div>
+            <h3>Kalkulator HPP UMKM</h3>
+            <p>
+              Aplikasi web untuk menghitung Harga Pokok Produksi (HPP) dan simulasi harga jual UMKM secara real-time. Dilengkapi input bahan baku per batch, biaya kemasan dan operasional per porsi, target margin persen/nominal, simulasi channel offline & online, grafik komposisi harga, serta riwayat menu tersimpan.
+            </p>
+            <div class="project-tech" aria-label="Teknologi yang digunakan">Next.js · React · TypeScript · Tailwind CSS · Drizzle ORM</div>
+            <div class="project-links">
+              <a href="https://github.com/FadhilahFirman-CS/KALKULATOR-HPP-UMKM.git" target="_blank" rel="noreferrer">Open GitHub</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual" aria-hidden="true">
+              <img src="assets/DIGITAL-MENU (2).png" alt="" />
+            </div>
+            <div class="project-header">
+              <span>Website</span>
+              <span class="status">Deploy</span>
             </div>
             <h3>Digital Menu Resto Caffe</h3>
             <p>
@@ -494,7 +512,7 @@
             <span class="kicker">Lets Connect</span>
             <h2>Siap membangun pengalaman digital yang lebih rapi dan efektif.</h2>
           </div>
-          <a href="mailto:fadhilahfirman@gmail.com" class="btn btn-primary">Hubungi Saya</a>
+          <a href="https://linktr.ee/GendonSalting" target="_blank" rel="noreferrer" class="contact-link">linktr.ee/GendonSalting ↗</a>
         </div>
       </section>
     </main>
@@ -505,6 +523,6 @@
 
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/ScrollTrigger.min.js"></script>
-    <script src="script.js"></script>
+    <script src="script.js?v=5"></script>
   </body>
 </html>
